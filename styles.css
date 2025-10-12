@@ -1,0 +1,59 @@
+/* Custom styles to enhance Tailwind for Blackbox.ai clone */
+
+/* Font: Use Inter or similar sans-serif for modern look */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+/* Navigation enhancements */
+nav {
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+nav a:hover {
+    color: #3b82f6 !important; /* Blue hover */
+}
+
+/* Hero section gradients and shadows */
+.hero-section {
+    background: linear-gradient(to bottom, #111827, #1f2937);
+}
+
+.card {
+    transition: transform 0.2s ease-in-out;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+/* Message input styling */
+.message-input {
+    border: 1px solid #374151;
+    border-radius: 8px;
+}
+
+.message-input:focus-within {
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+/* Button styles */
+.btn-primary {
+    background: linear-gradient(135deg, #3b82f6, #1d4ed8);
+    transition: background 0.2s;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, #2563eb, #1e40af);
+}
+
+/* Footer text */
+.footer-text {
+    font-size: 0.875rem;
+    color: #9ca3af;
+}
